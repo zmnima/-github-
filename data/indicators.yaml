@@ -1,0 +1,97 @@
+# 定量指标库 (Quantitative Indicators) — 持续积累的时间序列底座
+# 每个指标含: 口径(definition)、单位、来源、置信度、series(逐期数据点)
+# 迭代约定: 每期只 *追加* 新的 series 点, 不覆盖历史; 形成可比趋势线。
+# confidence: high | med | low(示意/待核实)
+# !! 标记为 illustrative:true 的数值为示意, 待以一手来源替换。
+
+macro:                       # 宏观劳动力指标 (page: data-labor-market.html)
+  - id: skills_change_by_2030
+    name: 到2030年核心技能将发生变化的比例
+    unit: "%"
+    source: wef-fojr
+    confidence: high
+    series: [{period: "2025", value: 39}]
+
+  - id: reskill_need_share
+    name: 需再/升技能的劳动者比例(到2030)
+    unit: "%"
+    source: wef-fojr
+    confidence: med
+    illustrative: true
+    series: [{period: "2025", value: 59}]
+
+  - id: jobs_created_gross
+    name: 预计新创造岗位(毛, 到2030)
+    unit: "百万"
+    source: wef-fojr
+    confidence: med
+    illustrative: true
+    series: [{period: "2025", value: 170}]
+
+  - id: jobs_displaced
+    name: 预计被取代岗位(到2030)
+    unit: "百万"
+    source: wef-fojr
+    confidence: med
+    illustrative: true
+    series: [{period: "2025", value: 92}]
+
+org:                         # 组织人才指标 (page: data-talent-metrics.html)
+  - id: voluntary_turnover
+    name: 自愿离职率
+    definition: 主动离职人数 / 平均在职人数
+    unit: "%"
+    source: shrm-benchmark
+    confidence: low
+    illustrative: true
+    series:
+      - {period: "2023", value: 17.5}
+      - {period: "2024", value: 15.2}
+      - {period: "2025", value: 14.1}
+      - {period: "2026E", value: 13.6}
+
+  - id: internal_mobility
+    name: 内部流动率
+    definition: 内部调动 / 总岗位变动
+    unit: "%"
+    source: linkedin-wlr
+    confidence: low
+    illustrative: true
+    series:
+      - {period: "2023", value: 15}
+      - {period: "2024", value: 17}
+      - {period: "2025", value: 19}
+      - {period: "2026E", value: 21}
+
+  - id: time_to_fill
+    name: 招聘周期 Time-to-Fill
+    unit: "天"
+    source: shrm-benchmark
+    confidence: low
+    illustrative: true
+    series: [{period: "2025", value: 43}]
+
+  - id: engagement_rate
+    name: 员工敬业度(全球)
+    unit: "%"
+    source: gallup-sgw
+    confidence: med
+    illustrative: true
+    series: [{period: "2025", value: 23}]
+
+  - id: learning_hours
+    name: 人均年度学习时长
+    unit: "小时/人/年"
+    source: linkedin-wlr
+    confidence: low
+    illustrative: true
+    series: [{period: "2025", value: 30}]
+
+ai_adoption:                 # AI 在 HR 的采用 (page: trend-ai-in-hr.html)
+  - id: genai_expand_plan
+    name: 计划扩大生成式AI在HR应用的企业比例
+    unit: "%"
+    source: gartner-hr
+    confidence: low
+    illustrative: true
+    series: [{period: "2026", value: 61}]

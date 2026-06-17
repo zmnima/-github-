@@ -1,0 +1,85 @@
+# 趋势库 (Trends) — 定性洞察的结构化登记
+# 每条趋势含: 优先级打分(影响力×紧迫性)、状态、关联页面、关联标杆与指标。
+# priority: 0-100 编辑研判, 每期复盘调整, 用于 trends-2026-overview 优先级矩阵排序。
+# status: emerging | accelerating | mainstream | maturing
+
+trends:
+  - id: ai-in-hr
+    title: AI 与生成式 AI 重塑 HR
+    page: trend-ai-in-hr.html
+    priority: 94
+    status: accelerating
+    benchmarks: [ibm, microsoft]
+    indicators: [genai_expand_plan]
+
+  - id: skills-based-org
+    title: 技能型组织
+    page: trend-skills-based-org.html
+    priority: 88
+    status: accelerating
+    benchmarks: [microsoft, unilever]
+    indicators: [internal_mobility, skills_change_by_2030]
+
+  - id: continuous-learning
+    title: 全员持续学习与再/升技能
+    page: trends-2026-overview.html
+    priority: 85
+    status: mainstream
+    benchmarks: [dbs]
+    indicators: [learning_hours, reskill_need_share]
+
+  - id: leadership-managers
+    title: 领导力与中层管理者重塑
+    page: trends-2026-overview.html
+    priority: 82
+    status: accelerating
+    benchmarks: [microsoft]
+    indicators: []
+
+  - id: wellbeing
+    title: 员工健康与心理福祉
+    page: trend-wellbeing.html
+    priority: 80
+    status: mainstream
+    benchmarks: []
+    indicators: [engagement_rate]
+
+  - id: internal-mobility
+    title: 人才内部流动与人才市场
+    page: trends-2026-overview.html
+    priority: 76
+    status: accelerating
+    benchmarks: [unilever]
+    indicators: [internal_mobility]
+
+  - id: hybrid-work
+    title: 混合办公与灵活用工
+    page: trend-hybrid-work.html
+    priority: 72
+    status: mainstream
+    benchmarks: []
+    indicators: []
+
+  - id: people-analytics
+    title: 人力数据与 People Analytics
+    page: trends-2026-overview.html
+    priority: 70
+    status: accelerating
+    benchmarks: [ibm]
+    indicators: []
+
+  - id: pay-transparency
+    title: 全面薪酬与薪酬透明
+    page: trends-2026-overview.html
+    priority: 66
+    status: emerging
+    benchmarks: []
+    indicators: []
+
+  - id: dei-outcomes
+    title: DEI 从口号到结果
+    page: trends-2026-overview.html
+    priority: 62
+    status: mainstream
+    benchmarks: []
+    indicators: []

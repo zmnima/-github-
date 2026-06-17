@@ -1,0 +1,78 @@
+# 高质量信息源注册表 (High-Quality Source Registry)
+# 维护者: Claude Code  |  用途: 内容生成器在每期检索/核实时的来源清单
+# tier: A=一手权威/研究  B=行业分析  C=企业一手  D=二手参考(需交叉验证)
+# 每条尽量补充 url 与 cadence(发布频率)，便于定期抓取。
+
+sources:
+  - id: wef-fojr
+    name: World Economic Forum — Future of Jobs Report
+    tier: A
+    topics: [labor-market, skills, future-of-work]
+    cadence: 约每两年
+    url: https://www.weforum.org/reports/
+    notes: 岗位增减、技能变迁、再技能需求的核心基准。
+
+  - id: deloitte-hct
+    name: Deloitte — Global Human Capital Trends
+    tier: A
+    topics: [trends, wellbeing, skills, leadership]
+    cadence: 年度
+    url: https://www2.deloitte.com/global/en/insights/focus/human-capital-trends.html
+
+  - id: gartner-hr
+    name: Gartner — Top Priorities for HR Leaders
+    tier: A
+    topics: [trends, ai-in-hr, leadership]
+    cadence: 年度
+    url: https://www.gartner.com/en/human-resources
+
+  - id: mckinsey-org
+    name: McKinsey & Company — Talent & Organization
+    tier: A
+    topics: [future-of-work, skills, hybrid]
+    cadence: 持续
+    url: https://www.mckinsey.com/capabilities/people-and-organizational-performance
+
+  - id: mercer-gtt
+    name: Mercer — Global Talent Trends
+    tier: A
+    topics: [trends, ai-in-hr, rewards]
+    cadence: 年度
+    url: https://www.mercer.com/
+
+  - id: shrm-benchmark
+    name: SHRM — Human Capital Benchmarking
+    tier: A
+    topics: [talent-metrics]
+    cadence: 年度
+    url: https://www.shrm.org/
+
+  - id: gallup-sgw
+    name: Gallup — State of the Global Workplace
+    tier: B
+    topics: [engagement, wellbeing]
+    cadence: 年度
+    url: https://www.gallup.com/
+
+  - id: linkedin-wlr
+    name: LinkedIn — Workplace Learning Report
+    tier: B
+    topics: [learning, internal-mobility, skills]
+    cadence: 年度
+    url: https://learning.linkedin.com/resources/workplace-learning-report
+
+  - id: bersin
+    name: The Josh Bersin Company
+    tier: B
+    topics: [trends, ai-in-hr, skills]
+    cadence: 持续
+    url: https://joshbersin.com/
+
+  - id: ilo-oecd
+    name: ILO / OECD / Eurostat — 劳动力统计
+    tier: A
+    topics: [labor-market]
+    cadence: 持续
+    url: https://ilostat.ilo.org/
+
+# 交叉验证规则: 关键数字至少 2 个独立 A/B 级来源一致, 否则标记 confidence=low/示意。

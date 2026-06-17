@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>方法论与信息源 · 全球人力资源趋势分析</title>
+<meta name="description" content="信息源质量标准、定性与定量框架、置信度分级与迭代升级流程。">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header class="site-header"><nav class="nav">
+  <a class="brand" href="index.html"><span class="dot"></span><span>全球人力资源趋势<small>GLOBAL HR TRENDS · 趋势 · 数据 · 标杆 · 行动</small></span></a>
+  <div class="nav-links"><a href="index.html">首页</a><a href="trends-2026-overview.html">趋势洞察</a><a href="data-labor-market.html">数据分析</a><a href="benchmark-microsoft.html">标杆研究</a><a href="recommendations-chro.html">行动建议</a><a href="methodology.html">方法论</a><a href="changelog.html">更新日志</a></div>
+</nav></header>
+
+<section class="page-hero"><div class="wrap">
+  <span class="kicker">方法论 · METHODOLOGY</span>
+  <h1>方法论与信息源</h1>
+  <p class="lede">本站的可信度来自透明的方法：清晰的信息源质量标准、并行的定性与定量框架、明确的置信度分级，以及由 Claude Code 驱动的可重复迭代流程。</p>
+  <div class="hero-meta"><span>原则 <b>可溯源 · 可复现</b></span><span>分级 <b>置信度三档</b></span></div>
+</div></section>
+
+<main><div class="wrap">
+  <p class="crumbs"><a href="index.html">首页</a> / 方法论</p>
+
+  <h2>一、信息源质量标准</h2>
+  <p>优先采用以下层级的高质量信息源（详见 <code>playbook/01-信息源质量标准.md</code> 与 <code>data/sources.yaml</code>）：</p>
+  <table class="data">
+    <thead><tr><th>层级</th><th>类型</th><th>代表</th></tr></thead>
+    <tbody>
+      <tr><td>A · 一手权威</td><td>跨国机构 / 政府统计</td><td>WEF、ILO、OECD、Eurostat、各国劳工统计</td></tr>
+      <tr><td>A · 一手研究</td><td>大型咨询/学术调研</td><td>McKinsey、Deloitte、Gartner、Mercer、BCG、PwC、SHRM</td></tr>
+      <tr><td>B · 行业分析</td><td>专业分析师/平台</td><td>Josh Bersin、LinkedIn、Gallup、HBR</td></tr>
+      <tr><td>C · 企业一手</td><td>公司年报/官方披露</td><td>标杆企业官网、年报、官方案例</td></tr>
+      <tr><td>D · 二手参考</td><td>权威媒体报道</td><td>需交叉验证后使用，标注较低置信度</td></tr>
+    </tbody>
+  </table>
+  <div class="callout"><span class="h">采用规则</span>① 优先 A 级；② 关键数字至少 2 个独立来源交叉验证；③ 标注年份与口径；④ 区分"调研自报"与"实测"；⑤ 无法核实的数字标记为"示意"并降级置信度。</div>
+
+  <h2>二、定性框架</h2>
+  <p>每个趋势/标杆按统一结构分析：<strong>信号与驱动力 → 对组织的影响 → 跨国企业做法 → 风险与治理 → 行动启示</strong>。标杆案例统一为：背景 → 做法 → 成效 → 可迁移启示。模板见 <code>playbook/templates/</code>。</p>
+
+  <h2>三、定量框架</h2>
+  <p>定量层分两类：<b>宏观劳动力指标</b>（岗位/技能/缺口，见<a href="data-labor-market.html">数据分析</a>）与 <b>组织人才指标</b>（离职、流动、招聘、敬业、学习等，见<a href="data-talent-metrics.html">基准指标</a>）。每项指标在 <code>data/indicators.yaml</code> 中以时间序列存储，每期追加数据点，长期形成趋势线——这是"持续积累追踪"的核心机制。</p>
+
+  <h2>四、置信度分级</h2>
+  <div class="grid cols-3">
+    <div class="card"><h3><span class="confidence high">高</span></h3><p>多个 A 级一手来源一致；口径清晰、年份明确。</p></div>
+    <div class="card"><h3><span class="confidence med">中</span></h3><p>单一权威来源或来源间存在口径差异；或为合理归并。</p></div>
+    <div class="card"><h3><span class="confidence low">低</span></h3><p>示意值、二手来源或待核实；仅用于相对排序与方向判断。</p></div>
+  </div>
+  <p class="muted" style="margin-top:10px">本站当前多处数值标注为"示意"，将在后续迭代中由 Claude Code 用一手来源逐步替换与升级置信度。</p>
+
+  <h2>五、迭代升级流程（内容生成器）</h2>
+  <p>"内容生成器"= <strong>Claude Code + 仓库剧本</strong>。每个周期执行（详见 <code>playbook/05-迭代升级流程.md</code> 与根目录 <code>CLAUDE.md</code>）：</p>
+  <ol class="steps">
+    <li><strong>检索：</strong>按信息源清单抓取最新报告与数据。</li>
+    <li><strong>核实：</strong>交叉验证关键数字，更新置信度与年份。</li>
+    <li><strong>更新数据层：</strong>向 <code>data/*.yaml</code> 追加指标点、新增趋势/标杆条目。</li>
+    <li><strong>再生成：</strong>按模板重新渲染受影响的 HTML 页面。</li>
+    <li><strong>记录：</strong>在 <a href="changelog.html">更新日志</a> 与 <code>CHANGELOG.md</code> 写明改动与来源。</li>
+  </ol>
+
+  <div class="sources">
+    <h3>主要信息源清单</h3>
+    <ol>
+      <li>World Economic Forum — Future of Jobs Report</li>
+      <li>Deloitte — Global Human Capital Trends</li>
+      <li>Gartner — HR Leaders Priorities / Research</li>
+      <li>McKinsey & Company — Talent & Organization</li>
+      <li>Mercer — Global Talent Trends</li>
+      <li>SHRM — Human Capital Benchmarking</li>
+      <li>Gallup — State of the Global Workplace</li>
+      <li>LinkedIn — Workplace Learning Report</li>
+      <li>Josh Bersin Company — HR / 人才研究</li>
+      <li>ILO / OECD / Eurostat — 劳动力统计</li>
+    </ol>
+  </div>
+</div></main>
+
+<footer class="site-footer"><div class="wrap">
+  <div><b>全球人力资源趋势分析</b> · 基于高质量信息源的持续追踪与内容生成器<br>定性 + 定量 · 不断迭代升级</div>
+  <div>© <span data-year></span> · 由 Claude Code 定期维护 · <a href="methodology.html">方法论</a> · <a href="changelog.html">更新日志</a></div>
+</div></footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+# 标杆案例库 (Benchmarks) — 跨国企业实践的结构化登记
+# confidence: 多数为 med, 因基于公开信息; 数字类成效标注 illustrative。
+# 迭代约定: 优先补充一手来源(官方/年报); 可新增新兴市场/中国企业案例。
+
+benchmarks:
+  - id: microsoft
+    company: Microsoft
+    page: benchmark-microsoft.html
+    industry: 科技
+    themes: [culture, skills, ai-in-hr]
+    summary: 成长型思维(learn-it-all) + 技能导向发展 + Viva/Copilot 员工体验。
+    confidence: med
+    sources: ["Hit Refresh", "微软官方 Viva/Copilot 资料", "第三方案例分析"]
+
+  - id: unilever
+    company: Unilever
+    page: benchmark-unilever.html
+    industry: 快消
+    themes: [internal-mobility, skills, flexible-work]
+    summary: 内部人才市场(Flex Experiences) + 任务化用工 + 大规模再技能。
+    confidence: med
+    sources: ["联合利华官方", "WEF 引用", "媒体/学界案例"]
+
+  - id: ibm
+    company: IBM
+    page: benchmark-ibm.html
+    industry: 科技/咨询
+    themes: [ai-in-hr, people-analytics, skills]
+    summary: AI 技能推断 + 学习推荐 + HR 自助自动化 + 离职预测。
+    confidence: med
+    sources: ["IBM 官方 watsonx/HR 案例", "People Analytics 研究"]
+
+  - id: dbs
+    company: DBS 星展银行
+    page: benchmark-dbs.html
+    industry: 金融
+    themes: [reskilling, culture, data]
+    summary: 像科技公司一样思考 + 全员数字/数据再技能 + 敏捷与数据文化。
+    confidence: med
+    sources: ["星展官方", "HBR 类案例", "行业奖项"]
+
+# 候选(下一期可补充):
+#   - Schneider Electric (开放人才市场), Mastercard (技能与流动),
+#   - 中国企业案例(如腾讯/字节/华为 的学习与人才实践, 需一手来源)
